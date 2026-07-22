@@ -1,0 +1,32 @@
+*{
+    font-family: "Amiri", serif;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding:20px ;
+}
+ .letter{
+    line-height: 24px;
+} 
+.letter-title{
+    text-align: center;
+}
+.recipient ,
+.sender
+ {
+     font-family: "Amiri", serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.lable{
+    width: 90px;
+}
+.letter-signature{
+    width:90px ;
+}
+.letter-body {
+  text-align: justify;
+}
+
+
